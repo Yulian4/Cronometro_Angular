@@ -1,0 +1,112 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #1a1b3a;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.contenedor-cronometro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  text-align: center;
+}
+
+.contenedor-cronometro h2 {
+  font-size: 1.8rem;
+  color: #a8b2ff;
+  text-shadow: 0 0 5px rgba(168, 178, 255, 0.4);
+  margin-bottom: 1rem;
+}
+
+.pantalla-cronometro {
+  width: 230px;
+  height: 230px;
+  border-radius: 50%;
+  border: 6px solid #6a75ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at center, #20224b 0%, #1a1b3a 100%);
+  box-shadow: 0 0 25px rgba(106, 117, 255, 0.2);
+  transition: all 0.3s ease;
+}
+
+.pantalla-cronometro:hover {
+  box-shadow: 0 0 35px rgba(106, 117, 255, 0.4);
+  transform: scale(1.02);
+}
+
+.tiempo {
+  font-size: 2.8rem;
+  font-weight: 600;
+  color: #fff;
+  letter-spacing: 2px;
+}
+
+.controles-cronometro {
+  display: flex;
+  gap: 1rem;
+}
+
+.boton {
+  padding: 0.7rem 1.3rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  font-weight: 500;
+}
+
+.boton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.boton-iniciar {
+  background-color: #00c46b;
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(0, 196, 107, 0.4);
+}
+
+.boton-iniciar:hover:not(:disabled) {
+  background-color: #00e07a;
+  box-shadow: 0 4px 18px rgba(0, 224, 122, 0.6);
+}
+
+.boton-detener {
+  background-color: #ff4b6e;
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(255, 75, 110, 0.4);
+}
+
+.boton-detener:hover:not(:disabled) {
+  background-color: #ff6989;
+  box-shadow: 0 4px 18px rgba(255, 105, 137, 0.6);
+}
+
+.boton-reiniciar {
+  background-color: #3e3f5f;
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(62, 63, 95, 0.3);
+}
+
+.boton-reiniciar:hover {
+  background-color: #52547a;
+}
+
+.info-cronometro {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #b3b3cc;
+}
+
+.info-cronometro p:first-child {
+  font-weight: 500;
+  color: #a8b2ff;
+}
